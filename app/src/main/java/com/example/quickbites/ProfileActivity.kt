@@ -1,7 +1,6 @@
 package com.example.quickbites
 
 import android.os.Bundle
-import androidx.compose.runtime.saveable.rememberSaveable
 import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
